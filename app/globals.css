@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FDF6EC;
+  --warm-brown: #5C3D2E;
+  --medium-brown: #8B6F47;
+  --light-brown: #C4A882;
+  --gold: #D4A955;
+  --warm-white: #FAF3E8;
+  --soft-beige: #EDE0D0;
+  --text-dark: #3B2A1F;
+  --text-medium: #6B5744;
+  --text-light: #9B8B7A;
+}
+
+@theme inline {
+  --color-background: var(--cream);
+  --color-foreground: var(--text-dark);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-lora);
+}
+
+body {
+  background: var(--cream);
+  color: var(--text-dark);
+  font-family: var(--font-source-sans), Arial, sans-serif;
+  min-height: 100vh;
+}
